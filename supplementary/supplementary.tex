@@ -1,0 +1,200 @@
+\documentclass[10pt]{article}
+
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\title{Supplementary Material\\[4pt]
+\large H\&E-Guided Tissue and ROI Sampling for Spatial Omics in Oncology:\\
+A Scoping Review of Computational Methods, Reliability, and Evaluation}
+\author{[Author Names]}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Supplementary Note S1: Multi-Track Database Search Strings (PRISMA-ScR)}
+\label{supp:search_strings}
+
+\noindent\textbf{Search window:} January~1, 2016 -- December~30, 2026 (final execution date: December~30, 2026).\\
+\textbf{Protocol registration:} No prior protocol was registered in PROSPERO or OSF; executable search scripts, raw API exports, screening logs, and coding sheets are openly archived.\\
+\textbf{Information sources:} Exhaustive title/abstract API queries across PubMed/MEDLINE, Europe~PMC (covering MEDLINE, PMC, bioRxiv, and medRxiv), and arXiv, supplemented by backward and forward citation snowballing across Web of Science, IEEE/ACM venues, and NeurIPS/ICML/ICLR/MICCAI/CVPR proceedings. Pre-2016 classical optimization and TMA references are cited strictly as contextual background and excluded from the 2016--2026 primary corpus ($n=50$).
+
+\subsection*{Track 1: Histology-Guided Core Track (\texttt{A AND B AND (C OR D)})}
+\paragraph{PubMed / MEDLINE (\texttt{[tiab]}).}
+\begin{quote}\footnotesize\ttfamily
+(("spatial transcriptomics"[tiab] OR "spatial omics"[tiab] OR "spatially resolved transcriptomics"[tiab]) AND ("histology"[tiab] OR "histopathology"[tiab] OR "whole-slide"[tiab] OR "whole slide"[tiab] OR "H\&E"[tiab] OR "pathology foundation"[tiab]) AND ("region of interest"[tiab] OR "ROI selection"[tiab] OR "field of view"[tiab] OR "tissue core"[tiab] OR "tissue microarray"[tiab] OR "tissue sampling"[tiab] OR "experimental design"[tiab] OR "power analysis"[tiab] OR "subset selection"[tiab] OR "submodular"[tiab] OR "active learning"[tiab] OR "uncertainty"[tiab] OR "confidence quantification"[tiab] OR "conformal prediction"[tiab] OR "benchmark"[tiab] OR "benchmarking"[tiab] OR "virtual spatial transcriptomics"[tiab])) AND ("2016/01/01"[Date - Publication] : "2026/12/31"[Date - Publication])
+\end{quote}
+
+\subsection*{Track 2: Spatial Design, Subsampling, and Uncertainty Track (\texttt{A AND (C\_design OR D\_uq)})}
+\paragraph{PubMed / MEDLINE (\texttt{[tiab]}).}
+\begin{quote}\footnotesize\ttfamily
+(("spatial transcriptomics"[tiab] OR "spatial omics"[tiab] OR "spatially resolved transcriptomics"[tiab] OR "spatial genomics"[tiab]) AND ("experimental design"[tiab] OR "power analysis"[tiab] OR "sketching"[tiab] OR "subset selection"[tiab] OR "submodular"[tiab] OR "region of interest selection"[tiab] OR "ROI selection"[tiab] OR "conformal prediction"[tiab] OR "conformal inference"[tiab] OR "uncertainty quantification"[tiab] OR "uncertainty-calibrated"[tiab] OR "confidence quantification"[tiab])) AND ("2016/01/01"[Date - Publication] : "2026/12/31"[Date - Publication])
+\end{quote}
+\noindent Equivalent \texttt{TITLE\_ABS:} queries were executed on Europe~PMC and \texttt{abs:} queries on arXiv (exact executable script archived as \texttt{scripts/prisma\_scoping\_search.py}).
+
+\vspace{0.8em}
+\section*{Supplementary Figure S1: Audited PRISMA-ScR Flow Diagram (2016--2026)}
+\label{supp:prisma_fig}
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}[
+    node distance=0.75cm and 1.1cm,
+    box/.style={rectangle, rounded corners=4pt, draw=black!75, fill=blue!4, text width=7.2cm, align=center, minimum height=0.95cm, font=\footnotesize},
+    excl/.style={rectangle, rounded corners=4pt, draw=red!60!black, fill=red!4, text width=5.8cm, align=left, minimum height=0.95cm, font=\scriptsize},
+    finalbox/.style={rectangle, rounded corners=4pt, draw=teal!70!black, fill=teal!8, thick, text width=7.2cm, align=center, minimum height=1.1cm, font=\footnotesize\bfseries},
+    arr/.style={-{Latex[length=2.2mm]}, thick, draw=black!70}
+]
+\node[box] (id) {\textbf{Identification (2016--2026)}\\ Track 1 + Track 2 API records (PubMed, EPMC, arXiv): $n = 375$\\ Targeted conference \& citation snowballing (2016--2026): $n = 20$\\ Total records identified: $n = 395$};
+
+\node[box, below=of id] (dedup) {\textbf{Deduplication \& Title/Abstract Screening}\\ Unique records screened: $n = 243$ ($223$ API + $20$ snowballing)};
+
+\node[excl, right=of dedup] (excl1) {\textbf{Excluded at title/abstract:} $n = 68$\\ -- Biological application only ($n=26$)\\ -- Reviews, tutorials, or protocols ($n=17$)\\ -- Non-oncology / unrelated domain ($n=15$)\\ -- Superseded preprint duplicate ($n=10$)};
+
+\node[box, below=of dedup] (ft) {\textbf{Full-Text Eligibility Assessment}\\ Articles assessed in full text: $n = 175$};
+
+\node[excl, right=of ft] (excl2) {\textbf{Excluded at full text:} $n = 125$\\ -- Out-of-scope method without sampling/UQ link ($n=103$)\\ -- Downstream non-sampling tool (deconv., SVG, viewer; $n=22$)};
+
+\node[finalbox, below=of ft] (inc) {Included 2016--2026 Primary Studies: $n = 50$\\ {\normalfont\scriptsize Peer-reviewed: $34$ ($68.0\%$) \quad|\quad Preprints (*): $16$ ($32.0\%$)}\\ {\normalfont\scriptsize $35$ computational method papers + $15$ dataset/benchmark resources}};
+
+\draw[arr] (id) -- (dedup);
+\draw[arr] (dedup) -- (excl1);
+\draw[arr] (dedup) -- (ft);
+\draw[arr] (ft) -- (excl2);
+\draw[arr] (ft) -- (inc);
+\end{tikzpicture}
+\caption*{Audited PRISMA-ScR flow diagram (strict window January~1, 2016 -- December~30, 2026). Pre-2016 classical optimization and TMA citations ($n=5$) are tracked strictly as foundational background references outside the 50-study corpus.}
+\end{figure}
+
+\clearpage
+\section*{Supplementary Table S1: Complete Extraction Table of All 50 Included 2016--2026 Primary Studies}
+\label{supp:table_s1}
+
+{\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{longtable}{@{}r p{3.4cm} p{2.3cm} c c p{2.5cm} p{2.2cm} c p{1.9cm}@{}}
+\caption*{Complete audit table of all $n=50$ included 2016--2026 publications and resources (34 peer-reviewed, 16 preprints*; 35 computational method papers, 15 datasets/benchmarks). Every entry is present in \texttt{references.bib} and cited in the main text.}\\
+\toprule
+\textbf{\#} & \textbf{Study / Framework} & \textbf{BibTeX Key} & \textbf{Year} & \textbf{Status} & \textbf{Primary Group} & \textbf{Functional Role} & \textbf{Tier} & \textbf{Platform Scope} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\#} & \textbf{Study / Framework} & \textbf{BibTeX Key} & \textbf{Year} & \textbf{Status} & \textbf{Primary Group} & \textbf{Functional Role} & \textbf{Tier} & \textbf{Platform Scope} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & QuPath (Bankhead et al.) & \texttt{bankhead2017qupath} & 2017 & Peer-rev. & F1: Heuristics \& Purity & Region prioritization & Resource & WSI / TMA \\
+2 & S2-omics (Yuan et al.) & \texttt{yuan2025s2omics} & 2025 & Peer-rev. & F2: Representation \& Clustering & Physical/exp. selection & Tier 2 & Visium HD, Xenium, CosMx \\
+3 & RECON* (Yang et al.) & \texttt{yang2026recon} & 2026 & Preprint* & F2: Representation \& Clustering & Physical/exp. selection & Tier 1 & Xenium, Orion \\
+4 & Generalist-Specialist ROI* (Castillo et al.) & \texttt{castillo2026modular} & 2026 & Preprint* & F2: Representation \& Clustering & Physical/exp. selection & Tier 2 & GeoMx DSP, mIF \\
+5 & CLAM (Lu et al.) & \texttt{lu2021clam} & 2021 & Peer-rev. & F3: Attention \& VLM Saliency & Signal generation & Tier 2 & H\&E WSI \\
+6 & CONCH (Lu et al.) & \texttt{lu2024conch} & 2024 & Peer-rev. & F3: Attention \& VLM Saliency & Signal generation & Tier 2 & H\&E WSI (VLM) \\
+7 & SpatialFinder (Xu et al.) & \texttt{xu2026spatialfinder} & 2026 & Peer-rev. & F3: Attention \& VLM Saliency & Region prioritization & Tier 1 & Visium HD \\
+8 & ST-Net (He et al.) & \texttt{he2020integrating} & 2020 & Peer-rev. & F4: Molecular Inference \& Priors & Signal generation & Tier 1 & Legacy ST \\
+9 & HisToGene* (Pang et al.) & \texttt{pang2021histogene} & 2021 & Preprint* & F4: Molecular Inference \& Priors & Signal generation & Tier 1 & Legacy ST / Visium \\
+10 & Hist2ST (Zeng et al.) & \texttt{zeng2022hist2st} & 2022 & Peer-rev. & F4: Molecular Inference \& Priors & Signal generation & Tier 1 & Legacy ST / Visium \\
+11 & BLEEP (Xie et al.) & \texttt{xie2023bleep} & 2023 & Peer-rev. & F4: Molecular Inference \& Priors & Signal generation & Tier 1 & Visium \\
+12 & SEAL* (Hemker et al.) & \texttt{hemker2026seal} & 2026 & Preprint* & F4: Molecular Inference \& Priors & Signal generation & Tier 2 & Multi-platform ST \\
+13 & GHIST (Nature Methods) & \texttt{ghist2025nm} & 2025 & Peer-rev. & F4: Molecular Inference \& Priors & Signal generation & Tier 2 & Xenium / Visium \\
+14 & iSCALE* (bioRxiv) & \texttt{iscale2025biorxiv} & 2025 & Preprint* & F4: Molecular Inference \& Priors & Signal generation & Tier 1 & Large-tissue ST \\
+15 & Coladan (Wang et al.) & \texttt{wang2026coladan} & 2026 & Peer-rev. & F4: Molecular Inference \& Priors & Signal generation & Tier 2 & Visium (3K profiles) \\
+16 & ResSAT (Genome Biology) & \texttt{ressat2026gb} & 2026 & Peer-rev. & F4: Molecular Inference \& Priors & Signal generation & Tier 1 & Visium \\
+17 & HECLIP (Bioinformatics) & \texttt{heclip2025bioinf} & 2025 & Peer-rev. & F4: Molecular Inference \& Priors & Signal generation & Tier 1 & Visium \\
+18 & SciSt (Brief. Bioinform.) & \texttt{scist2025bib} & 2025 & Peer-rev. & F4: Molecular Inference \& Priors & Signal generation & Tier 1 & Visium \\
+19 & DeepSpot* (medRxiv) & \texttt{deepspot2025medrxiv} & 2025 & Preprint* & F4: Molecular Inference \& Priors & Signal generation & Tier 2 & Visium \\
+20 & Phoenix* (bioRxiv) & \texttt{phoenix2026biorxiv} & 2026 & Preprint* & F4: Molecular Inference \& Priors & Signal generation & Tier 2 & Pan-cancer ST \\
+21 & IST Power Analysis (Baker et al.) & \texttt{baker2023insilico} & 2023 & Peer-rev. & F6: Experimental Design \& Seq. Opt. & Region prioritization & Theory / Sim. & Imaging \& Seq. ST \\
+22 & Structured Batch GP (Jones et al.) & \texttt{jones2024optimizing} & 2024 & Peer-rev. & F6: Experimental Design \& Seq. Opt. & Physical/exp. selection & Tier 1 & 3D serial slices \\
+23 & PoweREST* (bioRxiv) & \texttt{powerest2024biorxiv} & 2024 & Preprint* & F6: Experimental Design \& Seq. Opt. & Region prioritization & Theory / Sim. & Visium \\
+24 & spaDesign* (bioRxiv) & \texttt{spadesign2024biorxiv} & 2024 & Preprint* & F6: Experimental Design \& Seq. Opt. & Region prioritization & Theory / Sim. & Seq.-based ST \\
+25 & spaCraft* (bioRxiv) & \texttt{spacraft2026biorxiv} & 2026 & Preprint* & F6: Experimental Design \& Seq. Opt. & Region prioritization & Theory / Sim. & Multi-sample ST \\
+26 & STRATA* (Zhu et al.) & \texttt{zhu2026strata} & 2026 & Preprint* & F6: Experimental Design \& Seq. Opt. & Physical/exp. selection & Tier 1 & 3D ST slices \\
+27 & Spatial Sketching (Gingerich et al.) & \texttt{gingerich2026sketching} & 2026 & Peer-rev. & Adj. 1: Post-Acq. Subsampling & Post-acq. subsampling & Tier 1 & Visium, Xenium \\
+28 & TISSUE (Sun et al.) & \texttt{sun2024tissue} & 2024 & Peer-rev. & Adj. 2: Prediction UQ \& Robustness & Signal generation & Tier 1 & Single-cell ST \\
+29 & UTOPIA* (Jin et al.) & \texttt{jin2026utopia} & 2026 & Preprint* & Adj. 2: Prediction UQ \& Robustness & Signal generation & Tier 2 & Virtual ST (H\&E) \\
+30 & Virtual-ST UQ Bench.* (Batique et al.) & \texttt{batique2026probabilistic} & 2026 & Preprint* & Adj. 2: Prediction UQ \& Robustness & Dataset / Bench. & Tier 2 & Virtual ST (H\&E) \\
+31 & SPADE Conformal* (bioRxiv) & \texttt{spade2026biorxiv} & 2026 & Preprint* & Adj. 2: Prediction UQ \& Robustness & Signal generation & Tier 1 & Visium / scRNA \\
+32 & Pathology OOD UQ (Linmans et al.) & \texttt{linmans2023predictive} & 2023 & Peer-rev. & Adj. 2: Prediction UQ \& Robustness & Signal generation & Tier 2 & H\&E WSI \\
+33 & Stain Shift Study (Tellez et al.) & \texttt{tellez2019quantifying} & 2019 & Peer-rev. & Adj. 2: Prediction UQ \& Robustness & Dataset / Bench. & Tier 2 & H\&E WSI \\
+34 & Site-Shift Signatures (Howard et al.) & \texttt{howard2021impact} & 2021 & Peer-rev. & Adj. 2: Prediction UQ \& Robustness & Dataset / Bench. & Tier 2 & TCGA H\&E WSI \\
+35 & UNI (Chen et al.) & \texttt{chen2024uni} & 2024 & Peer-rev. & Found. / Data / Bench. & Signal generation & Tier 2 & H\&E WSI (FM) \\
+36 & Virchow (Vorontsov et al.) & \texttt{vorontsov2024virchow} & 2024 & Peer-rev. & Found. / Data / Bench. & Signal generation & Tier 2 & H\&E WSI (FM) \\
+37 & Prov-GigaPath (Xu et al.) & \texttt{xu2024gigapath} & 2024 & Peer-rev. & Found. / Data / Bench. & Signal generation & Tier 2 & H\&E WSI (FM) \\
+38 & VALIS Registration (Gatenbee et al.) & \texttt{valis2023nc} & 2023 & Peer-rev. & Found. / Data / Bench. & Signal generation & Resource & Serial WSI \\
+39 & HEST-1k (Jaume et al.) & \texttt{jaume2024hest} & 2024 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Resource & Multi-platform ST \\
+40 & STimage-1K4M (Chen et al.) & \texttt{chen2024stimage} & 2024 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Resource & Seq.-based ST \\
+41 & H\&E-to-ST Bench. (Wang et al.) & \texttt{wang2025benchmarking} & 2025 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Tier 2 & Visium / ST \\
+42 & SpaRED Benchmark (MedIA) & \texttt{spared2025media} & 2025 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Tier 1 & Visium \\
+43 & ST Data Quality Bench. (Genome Biol.) & \texttt{dataqual2026gb} & 2026 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Tier 2 & Visium / ST \\
+44 & Noise-Corrected RSC* (bioRxiv) & \texttt{rsc2026biorxiv} & 2026 & Preprint* & Found. / Data / Bench. & Dataset / Bench. & Tier 1 & Visium \\
+45 & SpaPath-Bench* (arXiv) & \texttt{spapath2026arxiv} & 2026 & Preprint* & Found. / Data / Bench. & Dataset / Bench. & Tier 1 & H\&E + ST \\
+46 & Her2ST Cohort (Andersson et al.) & \texttt{andersson2021spatial} & 2021 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Tier 3 & Legacy ST \\
+47 & ccRCC TLS Cohort (Meylan et al.) & \texttt{meylan2022tertiary} & 2022 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Tier 3 & Visium (FFPE/FF) \\
+48 & Xenium BC Cohort (Janesick et al.) & \texttt{janesick2023high} & 2023 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Tier 3 & Xenium + Visium \\
+49 & CosMx NSCLC Cohort (He et al.) & \texttt{he2022high} & 2022 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Resource & CosMx SMI \\
+50 & Visium HD CRC Cohort (Oliveira et al.) & \texttt{oliveira2025visiumhd} & 2025 & Peer-rev. & Found. / Data / Bench. & Dataset / Bench. & Resource & Visium HD \\
+\end{longtable}
+}
+
+\section*{Supplementary Table S2: Framework Selection Rules, Capability Scoring Rubric, and Validation Tiers}
+\label{supp:table_s2}
+
+\noindent\textbf{Selection rule for the Capability Matrix (Figure~3C):} To avoid subjective curation across the 35 computational method papers, Figure~3C includes (i)~\emph{all} physical/experimental subset selectors and dedicated pre-acquisition ROI-ranking frameworks in the 2016--2026 corpus (S2-omics, RECON*, Generalist--Specialist ROI*, SpatialFinder, Batch GP, STRATA*), (ii)~canonical representatives of experimental power planning (Baker et al.), combinatorial optimization theory (Submodular FL/DPPs), diagnostic saliency (CLAM), and H\&E-to-ST signal generation (ST-Net/Hist2ST/BLEEP and uncertainty-guided Coladan), (iii)~two pre-2016/baseline reference workflows separated below the computational subtotal (ngTMA/QuPath/HALO and random/grid/purity), and (iv)~all adjacent non-sampling categories (Spatial Sketching, TISSUE, UTOPIA*). Pure gene-expression regression variants sharing identical non-selection capabilities are not duplicated row-by-row so subtotals are not distorted.
+
+\begin{table}[h!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{2.9cm}p{4.3cm}p{4.3cm}p{4.3cm}@{}}
+\toprule
+\textbf{Capability Criterion} & \textbf{Explicitly Supported (\emph{Yes})} & \textbf{Partial / Heuristic (\emph{Partial})} & \textbf{Not Addressed (\emph{No})} \\
+\midrule
+Single-pass H\&E input & Operates directly on routine H\&E WSI without requiring iterative molecular assays. & Uses H\&E optionally or only alongside iterative/serial molecular measurements. & Requires measured ST/imaging data or purely synthetic tissue inputs. \\
+\addlinespace[3pt]
+Physical geometry \& non-overlap ($\mathcal{F}$) & Enforces explicit physical unit footprints and minimum non-overlap separation ($d_{\min}$) or destructive slice constraints. & Evaluates platform-sized windows/ROIs without explicit packing or separation constraints. & Operates on unconstrained spots, tiles, or cells with no physical acquisition unit. \\
+\addlinespace[3pt]
+Heterogeneous cost $C(S)\le B$ & Optimizes variable per-region assay costs ($c_i$) under a knapsack/monetary budget. & Considers FOV size/count trade-offs or generic knapsack theory without H\&E integration. & Assumes uniform cost per region or fixed cardinality $K$ only. \\
+\addlinespace[3pt]
+Rare-niche targeting & Explicitly models or evaluates statistical detection power for low-prevalence targets. & Supports optional user priors, text prompts, or post-hoc niche annotations. & Optimizes global coverage/correlation without minority-niche weighting. \\
+\addlinespace[3pt]
+Uncertainty in ROI selection & Propagates posterior or predictive uncertainty directly into the region-selection rule. & Outputs predictive uncertainty/confidence scores without coupling them to ROI selection. & Treats embeddings, saliency, or predicted expression deterministically. \\
+\addlinespace[3pt]
+Calibrated / adaptive ROI budgeting & Determines specimen- or study-level sample size/ROI count via statistical power or sequential stopping. & Provides a heuristic ROI-count rule (e.g., cluster coverage elbow) without statistical risk calibration. & Requires a fixed user-specified number of ROIs $K$ or does not budget regions. \\
+\addlinespace[3pt]
+External / cross-cohort (Tier~2) & Evaluated across external cohorts, centers, preservation protocols, or multiple spatial platforms. & Evaluated across synthetic multi-tissue regimes or multi-dataset computational benchmarks only. & Evaluated solely within a single cohort or within-slide retrospective setup (Tier~1). \\
+\addlinespace[3pt]
+Prospective wet-lab (Tier~4) & Executes H\&E-guided selection \emph{prior} to spatial omics acquisition on new specimens with end-to-end molecular yield audit. & Established prospective clinical tissue coring (e.g., pre-2016 ngTMA) without automated spatial-omics yield auditing. & No prospective wet-lab acquisition validation reported. \\
+\bottomrule
+\end{tabular}
+\caption*{Operational scoring rubric used to code the 11 computational 2016--2026 pre-acquisition frameworks, 2 baseline/pre-2016 reference workflows, and 3 adjacent non-sampling tools in Figure~3C.}
+\end{table}
+
+\begin{table}[h!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{2.2cm}p{4.3cm}p{4.2cm}p{4.7cm}@{}}
+\toprule
+\textbf{Validation Tier} & \textbf{Minimum Required Evidence} & \textbf{Independence Level} & \textbf{Primary Limitations} \\
+\midrule
+Tier~1 (Retrospective) & Virtual ROI/core selection evaluated \emph{in silico} on already-profiled ST slides. & Patient-disjoint splits required whenever supervised models are trained. & Ignores adjacent-section registration drift, tissue detachment, and wet-lab dropout. \\
+\addlinespace[3pt]
+Tier~2 (Cross-cohort) & Un-retuned evaluation on external cohorts, centers, scanners, FFPE/FF, or platforms. & Institution- and protocol-independent test set (distinct from within-center splits). & Still retrospective; pre-selected capture windows truncate full-slide search. \\
+\addlinespace[3pt]
+Tier~3 (Orthogonal) & Recovery verified against independent non-model ground truth (blinded pathology, mIF/mIHC, matched single-cell/in situ). & Independent biological assay or blinded clinical pathology review. & Resource-intensive; still does not test prospective physical coordinate transfer. \\
+\addlinespace[3pt]
+Tier~4 (Prospective) & H\&E-guided selection executed \emph{before} wet-lab profiling on new specimens with end-to-end yield audit. & Full prospective clinical or translational acquisition workflow. & High assay cost and turnaround; currently absent ($0/35$) among 2016--2026 computational methods. \\
+\bottomrule
+\end{tabular}
+\caption*{Operational definitions and minimum evidence standards for the four-tier validation framework (Section~7.3).}
+\end{table}
+
+\end{document}

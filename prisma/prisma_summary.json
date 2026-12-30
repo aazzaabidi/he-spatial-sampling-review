@@ -1,0 +1,122 @@
+{
+  "search_date": "2026-12-30",
+  "N_db_preprint_raw": 375,
+  "N_snowball_conf": 20,
+  "N_retrieved_total": 395,
+  "N_dedup_api": 223,
+  "N_unique_screened": 243,
+  "N_excluded_stage1_tiab": 68,
+  "Stage1_reasons": {
+    "E4_review_or_protocol": 17,
+    "E2_biological_application_only": 26,
+    "E3_non_oncology_domain": 15,
+    "E5_superseded_preprint": 10
+  },
+  "N_fulltext_assessed": 175,
+  "N_excluded_stage2_fulltext": 125,
+  "Stage2_reasons": {
+    "E6_out_of_scope_fulltext": 103,
+    "E6_non_sampling_downstream_method": 22
+  },
+  "N_included_total": 50,
+  "N_peer_reviewed": 34,
+  "N_preprints": 16,
+  "N_methods_total": 35,
+  "N_datasets_benchmarks": 15,
+  "N_peer_methods": 22,
+  "by_year": {
+    "2016": {
+      "Peer-reviewed": 0,
+      "Preprint": 0
+    },
+    "2017": {
+      "Peer-reviewed": 1,
+      "Preprint": 0
+    },
+    "2018": {
+      "Peer-reviewed": 0,
+      "Preprint": 0
+    },
+    "2019": {
+      "Peer-reviewed": 1,
+      "Preprint": 0
+    },
+    "2020": {
+      "Peer-reviewed": 1,
+      "Preprint": 0
+    },
+    "2021": {
+      "Peer-reviewed": 3,
+      "Preprint": 1
+    },
+    "2022": {
+      "Peer-reviewed": 3,
+      "Preprint": 0
+    },
+    "2023": {
+      "Peer-reviewed": 5,
+      "Preprint": 0
+    },
+    "2024": {
+      "Peer-reviewed": 8,
+      "Preprint": 2
+    },
+    "2025": {
+      "Peer-reviewed": 7,
+      "Preprint": 2
+    },
+    "2026": {
+      "Peer-reviewed": 5,
+      "Preprint": 11
+    }
+  },
+  "by_group": {
+    "F1: Heuristics & Purity": 1,
+    "F2: Representation & Clustering": 3,
+    "F3: Attention & VLM Saliency": 3,
+    "F4: Molecular Inference & Priors": 13,
+    "F6: Experimental Design & Seq. Opt.": 6,
+    "Adj. 1: Post-Acq. Subsampling": 1,
+    "Adj. 2: Prediction UQ & Robustness": 7,
+    "Foundations, Datasets & Benchmarks": 16
+  },
+  "by_role_all": {
+    "Region prioritization": 6,
+    "Physical / experimental selection": 5,
+    "Signal generation": 23,
+    "Post-acq. subsampling": 1,
+    "Dataset / Benchmark / Resource": 15
+  },
+  "by_role_methods": {
+    "Region prioritization": 6,
+    "Physical / experimental selection": 5,
+    "Signal generation": 23,
+    "Post-acq. subsampling": 1
+  },
+  "by_role_peer_methods": {
+    "Region prioritization": 3,
+    "Physical / experimental selection": 2,
+    "Signal generation": 16,
+    "Post-acq. subsampling": 1
+  },
+  "by_tier_all": {
+    "Resource": 6,
+    "Tier 2": 19,
+    "Tier 1": 18,
+    "Theory / Sim.": 4,
+    "Tier 3": 3
+  },
+  "by_tier_methods": {
+    "Resource": 2,
+    "Tier 2": 14,
+    "Tier 1": 15,
+    "Theory / Sim.": 4
+  },
+  "by_tier_peer_all": {
+    "Resource": 6,
+    "Tier 2": 13,
+    "Tier 1": 11,
+    "Theory / Sim.": 1,
+    "Tier 3": 3
+  }
+}

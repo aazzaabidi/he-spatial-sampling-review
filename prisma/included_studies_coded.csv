@@ -1,0 +1,51 @@
+key,short_name,year,pub_type,source_origin,taxonomy_group,functional_role,is_method,validation_tier,platform_scope
+bankhead2017qupath,QuPath (Bankhead et al.),2017,Peer-reviewed,Snowballing,F1: Heuristics & Purity,Region prioritization,True,Resource,WSI / TMA
+yuan2025s2omics,S2-omics (Yuan et al.),2025,Peer-reviewed,API,F2: Representation & Clustering,Physical / experimental selection,True,Tier 2,"Visium HD, Xenium, CosMx"
+yang2026recon,RECON* (Yang et al.),2026,Preprint,API,F2: Representation & Clustering,Physical / experimental selection,True,Tier 1,"Xenium, Orion"
+castillo2026modular,Generalist-Specialist ROI* (Castillo et al.),2026,Preprint,API,F2: Representation & Clustering,Physical / experimental selection,True,Tier 2,"GeoMx DSP, mIF"
+lu2021clam,CLAM (Lu et al.),2021,Peer-reviewed,Snowballing,F3: Attention & VLM Saliency,Signal generation,True,Tier 2,H&E WSI
+lu2024conch,CONCH (Lu et al.),2024,Peer-reviewed,Snowballing,F3: Attention & VLM Saliency,Signal generation,True,Tier 2,H&E WSI (VLM)
+xu2026spatialfinder,SpatialFinder (Xu et al.),2026,Peer-reviewed,Snowballing,F3: Attention & VLM Saliency,Region prioritization,True,Tier 1,Visium HD
+he2020integrating,ST-Net (He et al.),2020,Peer-reviewed,Snowballing,F4: Molecular Inference & Priors,Signal generation,True,Tier 1,Legacy ST
+pang2021histogene,HisToGene* (Pang et al.),2021,Preprint,Snowballing,F4: Molecular Inference & Priors,Signal generation,True,Tier 1,Legacy ST / Visium
+zeng2022hist2st,Hist2ST (Zeng et al.),2022,Peer-reviewed,Snowballing,F4: Molecular Inference & Priors,Signal generation,True,Tier 1,Legacy ST / Visium
+xie2023bleep,BLEEP (Xie et al.),2023,Peer-reviewed,Snowballing,F4: Molecular Inference & Priors,Signal generation,True,Tier 1,Visium
+hemker2026seal,SEAL* (Hemker et al.),2026,Preprint,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 2,Multi-platform ST
+ghist2025nm,GHIST (Nature Methods),2025,Peer-reviewed,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 2,Xenium / Visium
+iscale2025biorxiv,iSCALE* (bioRxiv),2025,Preprint,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 1,Large-tissue ST
+wang2026coladan,Coladan (Wang et al.),2026,Peer-reviewed,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 2,Visium (3K profiles)
+ressat2026gb,ResSAT (Genome Biology),2026,Peer-reviewed,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 1,Visium
+heclip2025bioinf,HECLIP (Bioinformatics),2025,Peer-reviewed,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 1,Visium
+scist2025bib,SciSt (Brief. Bioinform.),2025,Peer-reviewed,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 1,Visium
+deepspot2025medrxiv,DeepSpot* (medRxiv),2025,Preprint,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 2,Visium
+phoenix2026biorxiv,Phoenix* (bioRxiv),2026,Preprint,API,F4: Molecular Inference & Priors,Signal generation,True,Tier 2,Pan-cancer ST
+baker2023insilico,IST Power Analysis (Baker et al.),2023,Peer-reviewed,API,F6: Experimental Design & Seq. Opt.,Region prioritization,True,Theory / Sim.,Imaging & Seq. ST
+jones2024optimizing,Structured Batch GP (Jones et al.),2024,Peer-reviewed,API,F6: Experimental Design & Seq. Opt.,Physical / experimental selection,True,Tier 1,3D serial slices
+powerest2024biorxiv,PoweREST* (bioRxiv),2024,Preprint,API,F6: Experimental Design & Seq. Opt.,Region prioritization,True,Theory / Sim.,Visium
+spadesign2024biorxiv,spaDesign* (bioRxiv),2024,Preprint,API,F6: Experimental Design & Seq. Opt.,Region prioritization,True,Theory / Sim.,Seq.-based ST
+spacraft2026biorxiv,spaCraft* (bioRxiv),2026,Preprint,API,F6: Experimental Design & Seq. Opt.,Region prioritization,True,Theory / Sim.,Multi-sample ST
+zhu2026strata,STRATA* (Zhu et al.),2026,Preprint,API,F6: Experimental Design & Seq. Opt.,Physical / experimental selection,True,Tier 1,3D ST slices
+gingerich2026sketching,Spatial Sketching (Gingerich et al.),2026,Peer-reviewed,API,Adj. 1: Post-Acq. Subsampling,Post-acq. subsampling,True,Tier 1,"Visium, Xenium"
+sun2024tissue,TISSUE (Sun et al.),2024,Peer-reviewed,API,Adj. 2: Prediction UQ & Robustness,Signal generation,True,Tier 1,Single-cell ST
+jin2026utopia,UTOPIA* (Jin et al.),2026,Preprint,API,Adj. 2: Prediction UQ & Robustness,Signal generation,True,Tier 2,Virtual ST (H&E)
+batique2026probabilistic,Virtual-ST UQ Bench.* (Batique et al.),2026,Preprint,API,Adj. 2: Prediction UQ & Robustness,Dataset / Benchmark / Resource,False,Tier 2,Virtual ST (H&E)
+spade2026biorxiv,SPADE Conformal* (bioRxiv),2026,Preprint,API,Adj. 2: Prediction UQ & Robustness,Signal generation,True,Tier 1,Visium / scRNA
+linmans2023predictive,Pathology OOD UQ (Linmans et al.),2023,Peer-reviewed,Snowballing,Adj. 2: Prediction UQ & Robustness,Signal generation,True,Tier 2,H&E WSI
+tellez2019quantifying,Stain Shift Study (Tellez et al.),2019,Peer-reviewed,Snowballing,Adj. 2: Prediction UQ & Robustness,Dataset / Benchmark / Resource,False,Tier 2,H&E WSI
+howard2021impact,Site-Shift Signatures (Howard et al.),2021,Peer-reviewed,Snowballing,Adj. 2: Prediction UQ & Robustness,Dataset / Benchmark / Resource,False,Tier 2,TCGA H&E WSI
+chen2024uni,UNI (Chen et al.),2024,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Signal generation,True,Tier 2,H&E WSI (FM)
+vorontsov2024virchow,Virchow (Vorontsov et al.),2024,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Signal generation,True,Tier 2,H&E WSI (FM)
+xu2024gigapath,Prov-GigaPath (Xu et al.),2024,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Signal generation,True,Tier 2,H&E WSI (FM)
+valis2023nc,VALIS Registration (Gatenbee et al.),2023,Peer-reviewed,API,"Foundations, Datasets & Benchmarks",Signal generation,True,Resource,Serial WSI
+jaume2024hest,HEST-1k (Jaume et al.),2024,Peer-reviewed,API,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Resource,Multi-platform ST
+chen2024stimage,STimage-1K4M (Chen et al.),2024,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Resource,Seq.-based ST
+wang2025benchmarking,H&E-to-ST Bench. (Wang et al.),2025,Peer-reviewed,API,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Tier 2,Visium / ST
+spared2025media,SpaRED Benchmark (MedIA),2025,Peer-reviewed,API,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Tier 1,Visium
+dataqual2026gb,ST Data Quality Bench. (Genome Biol.),2026,Peer-reviewed,API,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Tier 2,Visium / ST
+rsc2026biorxiv,Noise-Corrected RSC* (bioRxiv),2026,Preprint,API,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Tier 1,Visium
+spapath2026arxiv,SpaPath-Bench* (arXiv),2026,Preprint,API,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Tier 1,H&E + ST
+andersson2021spatial,Her2ST Cohort (Andersson et al.),2021,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Tier 3,Legacy ST
+meylan2022tertiary,ccRCC TLS Cohort (Meylan et al.),2022,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Tier 3,Visium (FFPE/FF)
+janesick2023high,Xenium BC Cohort (Janesick et al.),2023,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Tier 3,Xenium + Visium
+he2022high,CosMx NSCLC Cohort (He et al.),2022,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Resource,CosMx SMI
+oliveira2025visiumhd,Visium HD CRC Cohort (Oliveira et al.),2025,Peer-reviewed,Snowballing,"Foundations, Datasets & Benchmarks",Dataset / Benchmark / Resource,False,Resource,Visium HD

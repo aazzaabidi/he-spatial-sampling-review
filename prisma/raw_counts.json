@@ -1,0 +1,14 @@
+{
+  "PubMed_Track1": 60,
+  "PubMed_Track2": 78,
+  "EuropePMC_Track1": 84,
+  "EuropePMC_Track2": 101,
+  "arXiv_Track1_raw": 49,
+  "arXiv_Track1_2016_2026": 49,
+  "arXiv_Track2_raw": 3,
+  "arXiv_Track2_2016_2026": 3,
+  "Total_retrieved_db_preprint": 375,
+  "Unique_after_dedup": 223,
+  "Unique_peer_reviewed": 109,
+  "Unique_preprints": 114
+}

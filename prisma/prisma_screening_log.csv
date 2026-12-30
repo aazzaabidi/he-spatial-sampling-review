@@ -1,0 +1,244 @@
+source_origin,year,pub_type,decision,reason,title
+API,2027,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spatial multi-omics and AI for decoding tumor heterogeneity: implications for target discovery and therapy resistance
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,A Practical Workflow for Spatial Transcriptomics Data Analysis: From Data Acquisition to Advanced Analyses
+API,2026,Preprint,INCLUDED,F2: Representation & Clustering,A modular generalist-specialist AI framework for ROI selection across spatial profiling workflow
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,A multimodal foundation model to integrate histology with spatial molecular programs
+API,2026,Preprint,INCLUDED,"Foundations, Datasets & Benchmarks",A noise-corrected metric for evaluating spatial transcriptomics predicted from histology
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,A practical guide to spatial transcriptomics: lessons from over 1000 samples
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,A single-cell-informed framework maps context-dependent myeloid damage-response states across cancers
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,A technical comparison of spatial transcriptomics platforms across six cancer types
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,A unified spatial transcriptome profiling of ten mouse organs
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,A zero-inflated hierarchical generalized transformation model to address non-normality in spatially-informed cell-type deconvolution
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Accurate delineation of cellular niches via integrated spatial transcriptomics and histological imaging with SYMOL
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Adenosine A2B Receptor Promotes Tumor Progression and Metastases in Undifferentiated Pleomorphic Sarcoma
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,"Amplification bias in sequencing-based spatial transcriptomics: sources, mechanisms, impacts, and mitigation strategies"
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,"An interpretable multi-task whole-slide histopathology AI model for non-small cell lung cancer: Cross-cohort generalisation, spatial attention-transcriptomic integration, and molecular-immune profiling"
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,AnchorR: A QuPath and R interface for collaborative exploration of spatial transcriptomics and histology
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Applications of single-cell RNA sequencing in fungal infections
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Artificial Intelligence and Machine Learning at the Multi-Omics Frontier of Plant Resilience to Biotic and Abiotic Stress
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,BRIDGE: A Multi-organ Histo-ST Foundation Model Enables Virtual Spatial Transcriptomics for Enhanced Few-shot Cancer Diagnosis
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,Bayesian Hyperspherical Graph Mixture-of-Experts Deciphers Cell-Cell Interaction in Spatial Transcriptomics
+API,2026,Preprint,INCLUDED,"Foundations, Datasets & Benchmarks",Benchmarking Pathology Foundation Models for Spatial Domain Understanding
+API,2026,Peer-reviewed,INCLUDED,Adj. 1: Post-Acq. Subsampling,Benchmarking sketching methods on spatial transcriptomics data
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,Beyond attention heatmaps: How to get better explanations for multiple instance learning models in histopathology
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Beyond image alignment: Challenges and emerging solutions for MSI-histology registration in multimodal spatial omics
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,BiTro: Bidirectional Transfer Learning Enhances Bulk and Spatial Transcriptomics Prediction in Cancer Pathological Images
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Calcified Artery Preparation and Processing with Preserved Morphology and RNA for Digital Spatial Profiling
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Central-to-Local Adaptive Generative Diffusion Framework for Improving Gene Expression Prediction in Data-Limited Spatial Transcriptomics
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Chromogenic in situ HCR as a targeted translational interface for routine molecular histology
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,"Clinical, Genomic, and Spatial Transcriptomic Features of Pancreatic Adenosquamous Carcinoma Support Subtype-Specific Therapeutic Strategies"
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Concept-based explanation of gene expression prediction from H&E images
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Continuous 3D Spatial Transcriptomics Reconstruction via Histology-Informed Implicit Neural Representations
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,CosMxScope: Scalable Reconstruction and Digital Pathology Integration of Imaging-Based Spatial Transcriptomics Data
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,CosMxScope: scalable reconstruction and digital pathology integration of imaging-based CosMx spatial transcriptomics data
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,CytoFormer: A Molecularly Supervised Cell Foundation Model for Histopathology Cell Classification
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Decoding plants cell by cell: opportunities and challenges in single-cell and spatial biology
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,DenMark: A Bayesian Hierarchical Model for Identifying Cell-Density Correlated Genes from Spatial Transcriptomics
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,"Dermatopathology 2030: Navigating the Digital, Computational and Molecular Convergence for Precision Diagnostics-Originated from a Round Table Discussion at A 66, Basel"
+API,2026,Preprint,INCLUDED,Adj. 2: Prediction UQ & Robustness,Detection of Spatially Aberrant Cells in Spatial Transcriptomics Data by Conformal Prediction
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Disentangled Information Asymmetry in Spatial High-dimensional Data Interpretation
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Do Foundation Models See Biology? Evaluating Attention Coherence with Spatial Transcriptomics in Glioblastoma
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,FAP-Targeted LTβR Agonist Drives HEV Differentiation and Immune Niche Formation for Improved Immunotherapy Response in Solid Tumors
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Fine-Grained and Reliable Cell Classification from Pathology Images
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,FlashDeconv reveals resolution horizons in atlas-scale spatial transcriptomics
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,FlashS reveals multiscale spatial gene programs at atlas scale
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,"From WSIs to Bulk, Spatial and Single-Cell Transcriptomics via Multi-Scale Graph Neural Networks"
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,GenVinci reconstructs 3D molecular tissue scenes from histology to map senescence across aging and disease
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,Generalized SIMEX Method: Polynomial Approximation for Extrapolation
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,GeoMx Digital Spatial Profiler Enables Layer-Specific Spatial Transcriptomic Profiling of the Human Retina: A Proof-of-Concept Study from Post-Coronovirus Disease 2019 Donor Tissue
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,HERO-ST: structure-conditioned spatial propagation for histology-based prediction of spatial gene expression
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,HiST: A Hierarchical Sparse Transformer for Cross-Modal Spatial Transcriptomics Modeling
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,HierarchicalDAEW: Domain-Aware Edge-Weighted Graph Convolution with Evidential Uncertainty for Multi-Section Spatial Gene Expression Prediction from H&E Histology
+API,2026,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Impact of data quality on deep learning prediction of spatial transcriptomics from histology images
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Independent benchmark of H&E-based gene expression prediction in skin
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,Insights Into Spatial Transcriptomics: Exploring Recent Technical Developments and Their Diverse Applications
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Integrated Single-Cell and Spatial Analysis Reveals Context-Dependent Myeloid-T Cell Interactions in Response to Immune Checkpoint Blockade in Head and Neck Cancer
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Integrating AI-Based Digital Pathology with Spatial Transcriptomics for Deeper Insight
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,MINT: Generative Reconstruction of Single-Cell Spatial Transcriptomics and Cross-Section Orthogonal Modalities
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,MINT: Molecularly Informed Training with Spatial Transcriptomics Supervision for Pathology Foundation Models
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Mapping the immune environment: spatiotemporal dynamics in cardiovascular events
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,MoLF: Mixture-of-Latent-Flow for Pan-Cancer Spatial Gene Expression Prediction from Histology
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,"More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology"
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,Morphology-Guided Conditional Autoregressive Negative Binomial Models for Predicting Spatial Gene Expression from Histology
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,"Multimodal AI in precision medicine: linking omics, imaging and clinical decisions"
+API,2026,Preprint,INCLUDED,Adj. 2: Prediction UQ & Robustness,Multiscale confidence quantification for virtual spatial transcriptomics with UTOPIA
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,"Native, Memory-Bounded Conversion of Mass Spectrometry Imaging Data into the SpatialData Ecosystem"
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Navigating the rapidly evolving landscape of sequencing-based spatial transcriptomics technologies: a comprehensive multi-platform benchmark
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,Nonparametric kernel-based detection of spatially variable genes with adaptive shrinkage and scalable multi-sample inference
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,"Ocular immunogeography: a spatial framework for immune surveillance, inflammation, and repair in the eye"
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,Odon: an ultra-fast viewer for spatial proteomics
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,On technical biases in imaging spatial transcriptomics
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,PRESS: Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&E Images
+API,2026,Preprint,INCLUDED,F4: Molecular Inference & Priors,Pan-cancer virtual spatial transcriptomics from routine histology with Phoenix
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Performance of deep learning methods for spatial gene expression prediction from histology images: a comprehensive assessment
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Population Analysis and Immunologic Landscape of Melanoma in People Living with HIV
+API,2026,Preprint,INCLUDED,Adj. 2: Prediction UQ & Robustness,Probabilistic uncertainty in virtual spatial transcriptomics from histology is largely redundant with the predicted mean
+API,2026,Preprint,INCLUDED,F2: Representation & Clustering,RECON infers regions of interest from H&E images and reconstructs whole-slide molecular profiles at single-cell resolution
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,REST: Reliability-Guided Spatial Transcriptomics Supervision for Gene Expression Prediction from Histopathological HE-Stained Images
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,Recent advances in phosphoproteomics based on mass spectrometry and its clinical application prospects
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Reconstructing Gene Expression Fields from Histology
+API,2026,Peer-reviewed,INCLUDED,F4: Molecular Inference & Priors,ResSAT: enhancing spatial transcriptomics prediction from H&E-stained histology images with an interactive spot transformer
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Robust and interpretable prediction of gene markers and cell types from spatial transcriptomics data
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,S2potAE: multimodal spatial spot autoencoder integrating image and transcriptomic features for deconvolution
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,SIMO – Single Section Integrative Multi-Omics – spatial mapping of metabolites and lipids combined with region-specific proteomics in a single tissue slice
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,SNR-ST-Mix: Sample-specific Neighborhood Regression Mixup for Augmented Spatial Transcriptomics Imputation with Deep Neural Network
+API,2026,Preprint,INCLUDED,F6: Experimental Design & Seq. Opt.,STRATA: Reinforcement-driven Active Sampling with Tri-paradigm Adaptation for Efficient 3D Spatial Transcriptomics
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Serum cytokines predict response and survival in esophageal squamous cell carcinoma receiving chemoradiotherapy combined with anti-PD-1 antibody: analyses of two phase II clinical trials
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Single-cell spatial multi-omics molecular pathology enabled by SuperFocus
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,SpaBiT: enhancing spatial transcriptomics resolution via bidirectional attention transformers
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,SpaReg: sparsity-based 3D reconstruction of tissue microenvironments at native resolution across morphological and spatial molecular modalities
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,SparseAEH: Scalable autoregressive expression histology discovery in spatial transcriptomics via sparse Gaussian kernels
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,"Spatial Biology Evolution: Past, Present and Future of Mapping Life in Context"
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Spatial Transcriptomics Reveals Location-Specific Tumor Cell Subtypes and Signaling within Multifocal Small Intestinal Neuroendocrine Tumors
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Spatial analysis of canine glioma reveals heterogeneous intratumoral niches characterized by distinct patterns of cell plasticity and immunosuppression
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Spatial and single-nuclei transcriptomics reveals idiosyncratic and generic patterns in papillary and anaplastic thyroid cancers
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Spatial transcriptomic analysis reveals coordinated gene expression in ovarian clear cell carcinoma and adjacent endometriosis in UK and Japanese patients
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Spatial transcriptomic programs relate to spectrolaminar rhythms across macaque cortex
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Spatial transcriptomics reveals differences in bronchus-associated lymphoid tissue composition in stable and rejecting human lung allografts
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spatial tumor microenvironmental architecture of chemoradiotherapy-resistant residual esophageal squamous cell carcinoma
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,Spatially guided translation from histology images to transcriptomic profiles using foundation model-driven contrastive learning
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spider: a flexible and unified framework for simulating spatial transcriptomics data
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,Ten quick tips for spatial transcriptomics analysis
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,The H63D Polymorphism in the HFE Gene Promotes Aggressive Disease Phenotypes in Pancreatic Ductal Adenocarcinoma
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,The predictive dermatome: a technical framework for spatial AI mapping of molecular skin aging
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Towards Scalable Context-Aware Single-Cell Spatial Transcriptomics Prediction from Histology Images
+API,2026,Preprint,INCLUDED,F4: Molecular Inference & Priors,Towards Spatial Transcriptomics-driven Pathology Foundation Models
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Transcriptomic Meta-Analysis as a Framework for Robust Cross-Study Biological Inference
+API,2026,Peer-reviewed,INCLUDED,F4: Molecular Inference & Priors,"Trimodal, uncertainty-guided whole-slide framework for genome-scale spatial expression and image-only virtual perturbation in cancer cohorts"
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Trustworthy super-resolution reconstruction across spatial omics modalities
+API,2026,Preprint,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Tumor-hepatocyte crosstalk drives a hepatic lactate-TGF-β axis of CD8 (+) T cell exhaustion and immunotherapy resistance in small-cell lung cancer liver metastases
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology
+API,2026,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,Unveiling gastric stem cell dynamics in gastric atrophy and carcinogenesis: revisiting mechanisms and advancing experimental models - a narrative review
+API,2026,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,VISTA uncovers missing gene expression and spatial-induced information for spatial transcriptomic data analysis
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,VOICE: A Vision-Omics Foundation Model Integrating Direct and Retrieval-Based Prediction of In-situ Single-Cell Gene Expression
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Virtual spatial transcriptomics from histopathology enables prognostic and therapeutic response prediction in cancer
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,platpy: A spatial-first framework for multi-layer spatial transcriptomic analysis
+API,2026,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,spEnhance: trustworthy super-resolution reconstruction across spatial omics modalities
+API,2026,Preprint,INCLUDED,F6: Experimental Design & Seq. Opt.,spaCraft: calibrated power analysis and sample-size planning for multi-sample spatial transcriptomics
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,A Large-Scale Benchmark of Cross-Modal Learning for Histology and Gene Expression in Spatial Transcriptomics
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Aberrant Activation of Wound-Healing Programs within the Metastatic Niche Facilitates Lung Colonization by Osteosarcoma Cells
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Adaptive Multi-Scale Integration Unlocks Robust Cell Annotation in Histopathology Images
+API,2025,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,BASIN: Bayesian mAtrix variate normal model with Spatial and sparsIty priors in Non-negative deconvolution
+API,2025,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Benchmarking the translational potential of spatial gene expression prediction from histology
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,C3-Diff: Super-resolving Spatial Transcriptomics via Cross-modal Cross-content Contrastive Diffusion Modelling
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,CNA detection from spatial transcriptomics using SpaCNA
+API,2025,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Completing spatial transcriptomics data for gene expression prediction benchmarking
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,"Comprehensive Single-Cell RNA Atlas of Human Laryngeal Normal, Preneoplastic, and Tumorigenic States"
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,DeepSpot2Cell: Predicting Virtual Single-Cell Spatial Transcriptomics from H&E images using Spot-Level Supervision
+API,2025,Preprint,INCLUDED,F4: Molecular Inference & Priors,DeepSpot: Leveraging Spatial Context for Enhanced Spatial Transcriptomics Prediction from H&E Images
+API,2025,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,Designing smart spatial omics experiments with S2Omics
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Digital pathology and spatial omics in steatohepatitis: Clinical applications and discovery potentials
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Dual-Path Knowledge-Augmented Contrastive Alignment Network for Spatially Resolved Transcriptomics
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Ectopic expression of GDF15 in cancer-associated fibroblasts enhances melanoma immunosuppression via the GFRAL/RET cascade
+API,2025,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,From morphology to single-cell molecules: high-resolution 3D histology in biomedicine
+API,2025,Preprint,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,GROVER: Graph-guided Representation of Omics and Vision with Expert Regulation for Adaptive Spatial Multi-omics Fusion
+API,2025,Peer-reviewed,INCLUDED,F4: Molecular Inference & Priors,HECLIP: histology-enhanced contrastive learning for imputation of transcriptomics profiles
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,HiFusion: Hierarchical Intra-Spot Alignment and Regional Context Fusion for Spatial Gene Expression Prediction from Histopathology
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,How to get the most out of your cancer spatial transcriptomics data
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Human Pancreatic Cancer Single-Cell Atlas Reveals Association of CXCL10+ Fibroblasts and Basal Subtype Tumor Cells
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Integrated Metabolomics and Spatial Transcriptomics of Cystic Pancreatic Cancer Precursors Reveals Dysregulated Polyamine Metabolism as a Biomarker of Progression
+API,2025,Preprint,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Integrating 12 Spatial and Single Cell Technologies to Characterise Tumour Neighbourhoods and Cellular Interactions in three Skin Cancer Types
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Kontextual reframes analysis of spatial omics data and reveals consistent cell relationships across images
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,MIST-Explorer: The Comprehensive Toolkit for Spatial Omic Analysis and Visualization of Single-Cell MIST Array Data
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Multiple instance learning with spatial transcriptomics for interpretable patient-level predictions: application in glioblastoma
+API,2025,Preprint,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,PH2ST:ST-Prompt Guided Histological Hypergraph Learning for Spatial Gene Expression Prediction
+API,2025,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,"SARC028 Samples Reveal an Interplay between TGF-β, IFN Signaling, and Low HLA Class I Expression as Contributors to Ewing Sarcoma Checkpoint Blockade Resistance"
+API,2025,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,"SARC028 samples reveal an interplay between TGF-beta, interferon signaling and low HLA class I expression as contributors to Ewing sarcoma checkpoint blockade resistance"
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,SPOmiAlign: A modality-agnostic framework for robust and scalable spatial multimodal alignment via feature matching
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,ST-DAI: Single-shot 2.5D Spatial Transcriptomics with Intra-Sample Domain Adaptive Imputation for Cost-efficient 3D Reconstruction
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching
+API,2025,Preprint,INCLUDED,F4: Molecular Inference & Priors,Scaling up spatial transcriptomics for large-sized tissues: uncovering cellular-level tissue architecture beyond conventional platforms with iSCALE
+API,2025,Peer-reviewed,INCLUDED,F4: Molecular Inference & Priors,SciSt: single-cell reference-informed spatial gene expression prediction from pathological images
+API,2025,Preprint,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Single Cell Spatial Transcriptomic Profiling Identifies a LINE1 Associated Disarrayed Immune Microenvironment in Hepatocellular Carcinoma
+API,2025,Peer-reviewed,INCLUDED,F2: Representation & Clustering,Smart spatial omics (S2-omics) optimizes region of interest selection to capture molecular heterogeneity in diverse tissues
+API,2025,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,SpaTM: topic models for inferring spatially informed transcriptional programs
+API,2025,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spatia: Multimodal Model for Prediction and Generation of Spatial Cell Phenotypes
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Spatial Profiling Identifies Tumor-Associated Stroma Enrichment and MIF as Potential Immunotherapy Targets in Primary Ewing Sarcomas
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Spatial Transcriptomics Advances the Use of Canine Patients in Cancer Research: Analysis of Osteosarcoma-Bearing Pet Dogs Enrolled in a Clinical Trial
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spatial Transcriptomics Expression Prediction from Histopathology Based on Cross-Modal Mask Reconstruction and Contrastive Learning
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Spatial Transcriptomics of Intraductal Papillary Mucinous Neoplasms Reveals Divergent Indolent and Malignant States
+API,2025,Peer-reviewed,INCLUDED,F4: Molecular Inference & Priors,Spatial gene expression at single-cell resolution from histology using deep learning with GHIST
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Spatial genomics reveals cholesterol metabolism as a key factor in colorectal cancer immunotherapy resistance
+API,2025,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spotiphy enables single-cell spatial whole transcriptomics across an entire section
+API,2025,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E2_biological_application_only,Surgical and Blood-Based Minimal Residual Disease in Patients with Ovarian Cancer after First-line Therapy: Clinical Outcomes and Translational Opportunities
+API,2025,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Systematic inference of super-resolution cell spatial profiles from histology images
+API,2025,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Web engine for tumor pathology image retrievals on massive scales
+API,2025,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,spVelo: RNA velocity inference for multi-batch spatial transcriptomics data
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Accurate Spatial Gene Expression Prediction by integrating Multi-resolution features
+API,2024,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Building a spatial transcriptomics platform
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Cross-modal Diffusion Modelling for Super-resolved Spatial Transcriptomics
+API,2024,Preprint,INCLUDED,"Foundations, Datasets & Benchmarks",HEST-1k: A Dataset for Spatial Transcriptomics and Histology Image Analysis
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Hypergraph Neural Networks Reveal Spatial Domains from Single-cell Transcriptomics Data
+API,2024,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,Idiosyncratic and generic single nuclei and spatial transcriptional patterns in papillary and anaplastic thyroid cancers
+API,2024,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,Kontextual: Reframing analysis of spatial omics data reveals consistent cell relationships across images
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,M2OST: Many-to-one Regression for Predicting Spatial Transcriptomics from Digital Pathology Images
+API,2024,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Matrix-assisted laser desorption/ionization mass spectrometry imaging as a new tool for molecular histopathology in epilepsy surgery
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Multi-modal Spatial Clustering for Spatial Transcriptomics Utilizing High-resolution Histology Images
+API,2024,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,Next-generation spatial transcriptomics: unleashing the power to gear up translational oncology
+API,2024,Peer-reviewed,INCLUDED,F6: Experimental Design & Seq. Opt.,Optimizing the design of spatial genomic studies
+API,2024,Preprint,INCLUDED,F6: Experimental Design & Seq. Opt.,PoweREST: Statistical Power Estimation for Spatial Transcriptomics Experiments to Detect Differentially Expressed Genes Between Two Conditions
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Rapid and memory-efficient analysis and quality control of large spatial transcriptomics datasets
+API,2024,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,ResSAT: Enhancing Spatial Transcriptomics Prediction from H&E- Stained Histology Images with Interactive Spot Transformer
+API,2024,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,SpaRED benchmark: Enhancing Gene Expression Prediction from Histology Images with Spatial Transcriptomics Completion
+API,2024,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,Spatial Transcriptomics of IPMN Reveals Divergent Indolent and Malignant Lineages
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spatial domain detection using contrastive self-supervised learning for spatial multi-omics technologies
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spatial resolution of transcriptomic plasticity states underpinning lethal morphologies in lung adenocarcinoma
+API,2024,Peer-reviewed,INCLUDED,Adj. 2: Prediction UQ & Robustness,TISSUE: uncertainty-calibrated prediction of single-cell spatial transcriptomics improves downstream analyses
+API,2024,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Technological advances and computational approaches for spatially-resolved transcriptomics
+API,2024,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,What makes for good morphology representations for spatial omics?
+API,2024,Preprint,INCLUDED,F6: Experimental Design & Seq. Opt.,spaDesign: A Statistical Framework to Improve the Design of Sequencing-based Spatial Transcriptomics Experiments
+API,2023,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Applications of multi-omics analysis in human diseases
+API,2023,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Benchmarking cell-type clustering methods for spatially resolved transcriptomics data
+API,2023,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Enhanced Complement Expression in the Tumor Microenvironment Following Neoadjuvant Therapy: Implications for Immunomodulation and Survival in Pancreatic Ductal Adenocarcinoma
+API,2023,Peer-reviewed,INCLUDED,F6: Experimental Design & Seq. Opt.,In silico tissue generation and power analysis for spatial omics
+API,2023,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Integrating multi-modal information to detect spatial domains of spatial transcriptomics by graph attention network
+API,2023,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Plant Single-Cell/Nucleus RNA-seq Workflow
+API,2023,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Probabilistic Graphical Modeling under Heterogeneity
+API,2023,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,SEPAL: Spatial Gene Expression Prediction from Local Graphs
+API,2023,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,ScribbleDom: using scribble-annotated histology images to identify domains in spatial transcriptomics data
+API,2023,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Single-cell transcriptomics for the assessment of cardiac disease
+API,2023,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,SpaDecon: cell-type deconvolution in spatial transcriptomics with semi-supervised learning
+API,2023,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,"Statistical Power Analysis for Designing Bulk, Single-Cell, and Spatial Transcriptomics Experiments: Review, Tutorial, and Perspectives"
+API,2023,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,Subclonal evolution and expansion of spatially distinct THY1-positive cells is associated with recurrence in glioblastoma
+API,2023,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E4_review_or_protocol,The dawn of spatial omics
+API,2023,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Virtual alignment of pathology image series for multi-gigapixel whole slide images
+API,2022,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,A comprehensive comparison on cell type composition inference for spatial transcriptomics data
+API,2022,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Biological Misinterpretation of Transcriptional Signatures in Tumor Samples Can Unknowingly Undermine Mechanistic Understanding and Faithful Alignment with Preclinical Data
+API,2022,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Cell type-specific inference of differential expression in spatial transcriptomics
+API,2022,Peer-reviewed,EXCLUDED_STAGE1_TIAB,E3_non_oncology_domain,Challenges and considerations for single-cell and spatially resolved transcriptomics sample collection during spaceflight
+API,2022,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,DeepST: identifying spatial domains in spatial transcriptomics by deep learning
+API,2022,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Defining transcriptomic niches in human fibrotic lung with multi-sample spatial transcriptomics analysis using the MAPLE algorithm
+API,2022,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Elucidating tumor heterogeneity from spatially resolved transcriptomics data by multi-view graph collaborative learning
+API,2022,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,"High resolution mapping of the breast cancer tumor microenvironment using integrated single cell, spatial and in situ analysis of FFPE tissue"
+API,2022,Preprint,EXCLUDED_STAGE1_TIAB,E5_superseded_preprint,Power analysis for spatial omics
+API,2022,Peer-reviewed,EXCLUDED_STAGE2_FULLTEXT,E6_out_of_scope_fulltext,Spatial Profiling of Protein and RNA Expression in Tissue: An Approach to Fine-tune Virtual Microdissection
+API,2020,Preprint,EXCLUDED_STAGE2_FULLTEXT,E6_non_sampling_downstream_method,scDesign2: a transparent simulator that generates high-fidelity single-cell gene expression count data with gene correlations captured
+Snowballing_Conf,2017,Peer-reviewed,INCLUDED,F1: Heuristics & Purity,QuPath (Bankhead et al.)
+Snowballing_Conf,2021,Peer-reviewed,INCLUDED,F3: Attention & VLM Saliency,CLAM (Lu et al.)
+Snowballing_Conf,2024,Peer-reviewed,INCLUDED,F3: Attention & VLM Saliency,CONCH (Lu et al.)
+Snowballing_Conf,2026,Peer-reviewed,INCLUDED,F3: Attention & VLM Saliency,SpatialFinder (Xu et al.)
+Snowballing_Conf,2020,Peer-reviewed,INCLUDED,F4: Molecular Inference & Priors,ST-Net (He et al.)
+Snowballing_Conf,2021,Preprint,INCLUDED,F4: Molecular Inference & Priors,HisToGene* (Pang et al.)
+Snowballing_Conf,2022,Peer-reviewed,INCLUDED,F4: Molecular Inference & Priors,Hist2ST (Zeng et al.)
+Snowballing_Conf,2023,Peer-reviewed,INCLUDED,F4: Molecular Inference & Priors,BLEEP (Xie et al.)
+Snowballing_Conf,2023,Peer-reviewed,INCLUDED,Adj. 2: Prediction UQ & Robustness,Pathology OOD UQ (Linmans et al.)
+Snowballing_Conf,2019,Peer-reviewed,INCLUDED,Adj. 2: Prediction UQ & Robustness,Stain Shift Study (Tellez et al.)
+Snowballing_Conf,2021,Peer-reviewed,INCLUDED,Adj. 2: Prediction UQ & Robustness,Site-Shift Signatures (Howard et al.)
+Snowballing_Conf,2024,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",UNI (Chen et al.)
+Snowballing_Conf,2024,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Virchow (Vorontsov et al.)
+Snowballing_Conf,2024,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Prov-GigaPath (Xu et al.)
+Snowballing_Conf,2024,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",STimage-1K4M (Chen et al.)
+Snowballing_Conf,2021,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Her2ST Cohort (Andersson et al.)
+Snowballing_Conf,2022,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",ccRCC TLS Cohort (Meylan et al.)
+Snowballing_Conf,2023,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Xenium BC Cohort (Janesick et al.)
+Snowballing_Conf,2022,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",CosMx NSCLC Cohort (He et al.)
+Snowballing_Conf,2025,Peer-reviewed,INCLUDED,"Foundations, Datasets & Benchmarks",Visium HD CRC Cohort (Oliveira et al.)

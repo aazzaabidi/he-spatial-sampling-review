@@ -1,0 +1,17 @@
+method,family,band,single_pass_he,physical_geom,heterog_cost,rare_niche,uq_in_selection,adaptive_budget,external_tier2,prospective_tier4
+S2-omics (2025),F2,comp_preacq,Yes,Partial,No,Partial,No,Partial,Yes,No
+RECON* (2026),F2,comp_preacq,Yes,Partial,No,No,No,No,No,No
+Gen.-Spec. ROI* (2026),F2,comp_preacq,Yes,Partial,No,Partial,No,No,Yes,No
+CLAM / MIL (2021),F3,comp_preacq,Yes,No,No,No,No,No,Yes,No
+SpatialFinder (2026),F3,comp_preacq,Yes,Partial,No,Partial,No,No,No,No
+ST-Net / Hist2ST / BLEEP,F4,comp_preacq,Yes,No,No,No,No,No,Yes,No
+Coladan (2026),F4,comp_preacq,Yes,No,No,No,Partial,No,Yes,No
+Submodular FL / DPPs,F5,comp_preacq,Partial,Partial,Partial,Partial,No,No,No,No
+"IST Power (Baker, 2023)",F6,comp_preacq,No,Partial,Partial,Yes,No,Yes,Partial,No
+"Batch GP (Jones, 2024)",F6,comp_preacq,No,Yes,Partial,Partial,Yes,Yes,No,No
+STRATA* (2026),F6,comp_preacq,Partial,Partial,No,No,Partial,Yes,No,No
+ngTMA / QuPath / HALO (ref.),F1,baseline_ref,Yes,Yes,No,Partial,No,No,Yes,Partial
+Random / Grid / Purity,F1,baseline_ref,Yes,Yes,No,No,No,No,Partial,No
+Spatial Sketching (2026),Adj.1,adjacent,No,No,No,Partial,No,No,Partial,No
+TISSUE (2024),Adj.2,adjacent,No,No,No,No,No,No,No,No
+UTOPIA* (2026),Adj.2,adjacent,Yes,No,No,No,No,No,Yes,No
