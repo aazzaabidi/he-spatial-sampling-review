@@ -32,6 +32,16 @@ he-spatial-sampling-review/
 ├── supplementary/
 │   ├── supplementary.tex                # Standalone LaTeX Supplementary Material (Note S1, Fig S1, Tables S1–S2)
 │   └── supplementary_search_strings.md  # Human-readable Boolean query blocks
+├── benchmark/
+│   ├── README.md                        # Comparative benchmark guide (methods, metrics, public cohorts, Kaggle setup)
+│   ├── kaggle_spatial_sampling_benchmark.ipynb  # Turnkey Kaggle GPU/CPU notebook for standardized evaluation
+│   ├── data.py                          # Unified SlideData loaders (Her2ST, Visium/.h5ad, HEST-1k, generic .npz)
+│   ├── features.py                      # H&E feature extractors (histomorphometry & GPU timm/foundation backbones)
+│   ├── geometry.py                      # Physical ROI/core candidate grid & strict non-overlap feasibility (F)
+│   ├── methods.py                       # Published baseline & representative sampling paradigms (F1–F6 + ST Oracle + external adapter)
+│   ├── metrics.py                       # Section 7.2 evaluation suite (Mol. Cosine, Recon r, Cluster Recall, Rare Recall, AUNRC)
+│   ├── evaluate.py                      # End-to-end patient-disjoint runner -> CSV, Markdown, elsarticle LaTeX & SVG/PNG curves
+│   └── requirements.txt                 # Optional spatial & GPU dependencies
 ├── bibliography/
 │   └── references.bib                   # 67 verified BibTeX entries (all 50 included 2016–2026 items + 17 context refs)
 └── LICENSE
